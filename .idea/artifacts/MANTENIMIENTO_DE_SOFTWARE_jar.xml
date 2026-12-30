@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="MANTENIMIENTO-DE-SOFTWARE:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/MANTENIMIENTO_DE_SOFTWARE_jar</output-path>
+    <root id="archive" name="MANTENIMIENTO-DE-SOFTWARE.jar">
+      <element id="module-output" name="MANTENIMIENTO-DE-SOFTWARE" />
+    </root>
+  </artifact>
+</component>
